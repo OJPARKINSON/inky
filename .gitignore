@@ -26,6 +26,10 @@ go.work.sum
 
 # env file
 .env
+main
+inky
+
+existing-python-lib/**
 
 # Editor/IDE
 # .idea/
